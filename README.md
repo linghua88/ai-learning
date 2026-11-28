@@ -1,5 +1,6 @@
 # ai-learning
 
+  
 An agent skill that turns your AI from an **answer machine** into a **question generator + grader** — so you actually learn the thing instead of just reading about it.
 
 一个把 AI 从「答题机」改造成「出题机 + 裁判机」的技能，用来真正学会一项技能，而不是「看过」。
