@@ -3,7 +3,7 @@
 > **一句话**：`ai-learning` 是把 AI 从「答题机」改造成「出题机 + 裁判机」的技能——它不许 AI 直接给你答案，而是用诊断、提示、裸测、变式、间隔复习，把你从「看懂了」推到「真的会」。
 >
 > 本机状态：已安装，斜杠命令为 `/ai-learning`。
-> 类型：GitHub 安装（King888888888/ai-learning），作者 Cyrus，版本 1.0.0。
+> 类型：GitHub 安装（linghua88/ai-learning），作者 linghua88，版本 1.0.0。
 
 ---
 

@@ -2,7 +2,7 @@
 name: ai-learning
 description: Use when learning new skills with AI. Guarded coaching.
 version: 1.0.0
-author: Cyrus
+author: linghua88
 license: MIT
 metadata:
   hermes:
