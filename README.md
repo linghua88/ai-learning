@@ -29,7 +29,7 @@ Same model, same students, same material. The only variable was **whether the AI
 ## Install
 
 ```bash
-npx skills add <owner>/ai-learning
+npx skills add King888888888/ai-learning
 ```
 
 Works with any agent that reads `SKILL.md` (Claude Code, Codex, Cursor, GitHub Copilot, Hermes, …).
@@ -92,7 +92,7 @@ This skill is a single Markdown file. It ships no scripts, makes no network call
 
 **它做什么**：三条硬规则（先问后讲 / 提示阶梯 / 必须裸测）+ 七阶段循环（定锚 → 诊断 → 拆解 → 单元学习 → 裸测 → 变式迁移 → 交付与间隔复习），并把进度写进本地日志，下次从薄弱点接着练。
 
-**怎么用**：`npx skills add <owner>/ai-learning`，然后对 agent 说「我想学 X」。或者在 Hermes 里直接 `/ai-learning 我想学 X`。
+**怎么用**：`npx skills add King888888888/ai-learning`，然后对 agent 说「我想学 X」。或者在 Hermes 里直接 `/ai-learning 我想学 X`。
 
 **边界**：概念类基本全覆盖；手艺类 AI 只能当 reviewer，交付物仍需真人看；运动/手术/演讲这类，AI 只做前期准备。
 
