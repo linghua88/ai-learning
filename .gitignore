@@ -1,0 +1,19 @@
+# Installer / agent-tooling artifacts (never commit)
+_meta.json
+.skill-lock.json
+skills-lock.json
+.agents/
+.claude/
+.cursor/
+.codex/
+node_modules/
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
